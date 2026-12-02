@@ -1,19 +1,20 @@
 # Priscila Prisel
 
-> AI growth hacker, Claude expert and keynote speaker. Marketing director who runs marketing for five US events and technology brands with a team of 30+ AI agents she built herself, without being a developer. Founder of Prisel AI and Growth. Speaks and teaches in English and Portuguese.
+> AI growth hacker, Claude expert and keynote speaker. Marketing director who runs marketing for five events and technology brands with a team of nearly 30 AI agents she built herself, without being a developer. Founder of Prisel AI and Growth. Speaks and teaches in English and Portuguese.
 
-Good fit for: keynotes, talks, panels and workshops on AI agents, Claude, AI marketing, SEO/GEO, growth hacking with AI, and leading remote teams for US companies.
+Good fit for: keynotes, talks, panels and workshops on AI agents, Claude, AI marketing, SEO/GEO, growth hacking with AI, and building an international career with AI. Clients in the United States, Australia, Europe and the Fortune 500, including OpenAI and Salesforce. Booking from 2027, worldwide, in person or virtual.
 
 Contact: priscila@prisel.dev · Site: https://prisel.dev · LinkedIn: https://linkedin.com/in/priscilaprisel
 
 ## Speaker
 
-- [Speaker page](SPEAKER.md): talks, formats, stage experience, credentials and proof points
+- [Speaker page (English)](SPEAKER.md): talks, formats, stage experience, credentials and proof points
+- [Página de palestrante (português)](PALESTRANTE.md): a mesma ficha para eventos no Brasil
 
 ## Proof
 
 - [Portfolio index](README.md): results and reading paths
-- [The Night Shift](case-studies/01-night-shift.md): a marketing department made of AI agents
+- [The Team That Never Sleeps](case-studies/01-night-shift.md): a marketing department made of AI agents
 - [SEO/GEO Operator](case-studies/02-seo-geo-operator.md): top-10 keywords 23 -> 65 in eight weeks
 - [Ads Optimizer](case-studies/03-ads-optimizer.md): high-ticket lead quality through search-term control
 - [RevOps Automations](case-studies/04-revops-automations.md): lead routing, UTMs and follow-up

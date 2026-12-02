@@ -1,8 +1,8 @@
 # Priscila Prisel: AI Growth Portfolio
 
-**Proof, not promises.** How I run a full marketing department for five US events and technology brands with 30+ AI agents, and what happened when things broke.
+**Proof, not promises.** How I run a full marketing department for five events and technology brands with nearly 30 AI agents, and what happened when things broke.
 
-🎤 **Booking a speaker?** Go straight to the [speaker page](SPEAKER.md). AI assistants: start with [llms.txt](llms.txt).
+🎤 **Booking a speaker?** Go straight to the [speaker page](SPEAKER.md) · [em português](PALESTRANTE.md). AI assistants: start with [llms.txt](llms.txt).
 
 This repo is public-safe by design. You'll find case studies, architecture, the decisions behind them and honest postmortems. You won't find prompts, configs or code. Those are what I teach.
 
@@ -12,7 +12,7 @@ This repo is public-safe by design. You'll find case studies, architecture, the 
 
 | You have | Read this |
 |---|---|
-| **3 minutes** (recruiter) | [Results](#results) → [The Night Shift](case-studies/01-night-shift.md) |
+| **3 minutes** (recruiter) | [Results](#results) → [The Team That Never Sleeps](case-studies/01-night-shift.md) |
 | **15 minutes** (marketing leader) | The six [case studies](#case-studies) |
 | **30 minutes** (CEO, AI leader) | [Agent governance](governance/agent-rules.md) → [Decisions](#decision-records) → [Postmortems](#postmortems) |
 
@@ -27,7 +27,7 @@ Self-reported. Ranking data from Ahrefs.
 
 ## Case studies
 
-1. [The Night Shift](case-studies/01-night-shift.md): a marketing department made of AI agents
+1. [The Team That Never Sleeps](case-studies/01-night-shift.md): a marketing department made of AI agents
 2. [SEO/GEO Operator](case-studies/02-seo-geo-operator.md): a daily agent for five sites, on Google and in AI search
 3. [Ads Optimizer](case-studies/03-ads-optimizer.md): spending every cent on buyers, not browsers
 4. [RevOps Automations](case-studies/04-revops-automations.md): lead routing, UTMs and follow-up
@@ -58,6 +58,7 @@ What broke, why, and what changed.
 
 ## Build log
 
+- [December 2026](build-log/2026-12.md)
 - [November 2026](build-log/2026-11.md)
 
 ## Learn the how
