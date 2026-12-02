@@ -1,4 +1,4 @@
-# The Night Shift
+# The Team That Never Sleeps
 
 **A marketing department made of AI agents. They work while I sleep, and they report in the morning.**
 
@@ -8,7 +8,7 @@
 
 ## The problem
 
-I'm a one-person marketing department for five US brands. Paid search, SEO, five websites, weekly newsletters, design requests from sales, CRM hygiene, reporting to the CEO. The company had paused hiring a marketing assistant. I needed the output of an agency without the headcount.
+I'm a one-person marketing department for five brands. Paid search, SEO, five websites, weekly newsletters, design requests from sales, CRM hygiene, reporting to the CEO. The company had paused hiring a marketing assistant. I needed the output of an agency without the headcount.
 
 ## What I built
 
