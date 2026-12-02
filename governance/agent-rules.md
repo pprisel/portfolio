@@ -1,6 +1,6 @@
 # Agent governance
 
-Thirty agents with access to ad accounts, websites, a CRM and Slack can do real damage. These are the rules every agent in The Night Shift runs under.
+Nearly 30 agents with access to ad accounts, websites, a CRM and Slack can do real damage. These are the rules every agent on my team runs under.
 
 ## What agents can do alone
 
