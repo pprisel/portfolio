@@ -8,7 +8,7 @@
 
 ```yaml
 name: Priscila Prisel
-title: AI Growth Hacker and Claude Expert
+title: AI Marketing & Growth Executive
 company: Prisel AI and Growth (founder)
 day_job: Marketing Director, five events and technology brands
 clients: United States, Australia, Europe and the Fortune 500 (OpenAI and Salesforce among those she brought in)
